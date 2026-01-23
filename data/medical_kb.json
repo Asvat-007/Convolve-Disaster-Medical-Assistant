@@ -1,0 +1,470 @@
+[
+    {
+      "title": "Fever - home care and when to see a doctor",
+      "category": "fever",
+      "text": "Rest, drink fluids/ORS, and monitor temperature. Seek urgent care if fever >39°C, lasts >3 days, breathing trouble, chest pain, confusion, severe dehydration, seizures, or rash with worsening symptoms."
+    },
+    {
+      "title": "High fever with chills",
+      "category": "fever",
+      "text": "Drink fluids, keep body cool, and rest. Seek medical help if severe chills, persistent high fever, or weakness. Avoid self-medication with antibiotics unless prescribed."
+    },
+    {
+      "title": "Fever in children - red flags",
+      "category": "fever",
+      "text": "Seek urgent care if child is very sleepy, breathing fast, unable to drink, has fits/seizures, bluish lips, stiff neck, persistent vomiting, or fever in infants under 3 months."
+    },
+    {
+      "title": "Fever with dehydration signs",
+      "category": "fever",
+      "text": "Give ORS, small sips frequently. Watch for dry mouth, less urination, dizziness, extreme weakness. Seek urgent care if unable to drink or fainting occurs."
+    },
+    {
+      "title": "Fever after flood exposure",
+      "category": "post_disaster_health",
+      "text": "After flood-water exposure, fever may indicate infection. Clean wounds, drink safe water, and seek medical evaluation if fever occurs within a few days."
+    },
+  
+    {
+      "title": "Cold and cough - basic care",
+      "category": "respiratory",
+      "text": "Rest, warm fluids, and steam inhalation may help. Seek care if breathlessness, chest pain, high fever, blood in sputum, or symptoms worsen after 3–5 days."
+    },
+    {
+      "title": "Sore throat - home care",
+      "category": "respiratory",
+      "text": "Gargle warm salt water, drink warm fluids, and rest voice. Seek medical help if severe pain, drooling, difficulty breathing, or swelling in neck."
+    },
+    {
+      "title": "Breathing difficulty - emergency steps",
+      "category": "respiratory",
+      "text": "Sit upright, loosen tight clothing, keep calm. If wheezing or severe breathlessness occurs, call emergency services immediately."
+    },
+    {
+      "title": "Asthma attack - first aid",
+      "category": "asthma",
+      "text": "Sit upright, stay calm, use prescribed inhaler. If symptoms are severe, lips turn blue, or unable to speak full sentences, call emergency services immediately."
+    },
+    {
+      "title": "Smoke inhalation - what to do",
+      "category": "respiratory",
+      "text": "Move to fresh air immediately. If coughing, wheezing, dizziness, or breathing difficulty occurs, seek urgent medical care."
+    },
+  
+    {
+      "title": "Dehydration - early signs and care",
+      "category": "dehydration",
+      "text": "Drink water/ORS frequently. Signs include thirst, dark urine, dizziness, dry mouth. Seek help if confusion, fainting, no urine for 8+ hours, or severe weakness."
+    },
+    {
+      "title": "Heat exhaustion - quick steps",
+      "category": "heat",
+      "text": "Move to shade, loosen clothing, sip water/ORS, cool body with wet cloth. Seek care if vomiting, fainting, or worsening symptoms."
+    },
+    {
+      "title": "Heat stroke - emergency",
+      "category": "heat",
+      "text": "Heat stroke is life-threatening. Call emergency services immediately. Cool the person rapidly with water, fan airflow, and keep them in shade."
+    },
+    {
+      "title": "Headache from dehydration",
+      "category": "dehydration",
+      "text": "Drink water/ORS, rest in cool place, avoid caffeine. Seek care if severe headache, vomiting, confusion, or neck stiffness."
+    },
+    {
+      "title": "Muscle cramps during heat",
+      "category": "heat",
+      "text": "Stop activity, rest, drink ORS/electrolytes, gently stretch muscles. Seek medical help if cramps persist or severe weakness occurs."
+    },
+  
+    {
+      "title": "Food poisoning - safe care",
+      "category": "food_poisoning",
+      "text": "Drink ORS/water, eat light foods, avoid oily/spicy food. Seek care if blood in stool, high fever, severe dehydration, persistent vomiting, or symptoms >2 days."
+    },
+    {
+      "title": "Vomiting - what to do",
+      "category": "gastro",
+      "text": "Take small sips of water/ORS frequently, rest, avoid heavy meals. Seek urgent care if vomiting blood, severe dehydration, or confusion."
+    },
+    {
+      "title": "Diarrhea - ORS usage",
+      "category": "gastro",
+      "text": "Use ORS after every loose stool. Maintain hydration. Seek help if severe weakness, blood in stool, high fever, or dehydration signs."
+    },
+    {
+      "title": "Stomach pain - red flags",
+      "category": "gastro",
+      "text": "Seek urgent medical help if severe persistent pain, fever with pain, vomiting blood, black stool, or abdominal swelling."
+    },
+    {
+      "title": "Safe water after disaster",
+      "category": "post_disaster_health",
+      "text": "Boil water for at least 1 minute if unsure. Use packaged water if possible. Avoid flood-contaminated water to prevent diarrhea and infections."
+    },
+  
+    {
+      "title": "Cuts and bleeding - first aid",
+      "category": "first_aid",
+      "text": "Apply direct pressure with clean cloth, elevate limb. Do not remove deeply stuck objects. Seek urgent care if bleeding doesn’t stop in 10 minutes or blood spurts."
+    },
+    {
+      "title": "Nosebleed - first aid",
+      "category": "first_aid",
+      "text": "Sit upright, lean forward, pinch soft part of nose for 10 minutes. Avoid leaning back. Seek help if bleeding lasts >20 minutes or after major injury."
+    },
+    {
+      "title": "Minor wound cleaning",
+      "category": "first_aid",
+      "text": "Wash hands, clean wound with clean water, apply antiseptic, cover with sterile dressing. Watch for redness, swelling, pus, or fever."
+    },
+    {
+      "title": "Deep wound - warning",
+      "category": "first_aid",
+      "text": "If deep, gaping, or dirty wound, seek medical care for stitches and tetanus advice. Keep pressure to reduce bleeding."
+    },
+    {
+      "title": "Bleeding with dizziness",
+      "category": "first_aid",
+      "text": "Lay the person down, raise legs if safe, apply pressure on wound, call emergency services if fainting or heavy bleeding."
+    },
+  
+    {
+      "title": "Burns - immediate steps",
+      "category": "burns",
+      "text": "Cool burn under running water 10–20 minutes. Remove rings/tight items. Cover with clean non-stick cloth. Avoid toothpaste/ice. Seek care for large/deep burns."
+    },
+    {
+      "title": "Chemical burn - emergency",
+      "category": "burns",
+      "text": "Rinse with lots of clean running water for 20 minutes. Remove contaminated clothing carefully. Seek urgent medical care."
+    },
+    {
+      "title": "Electrical burn - emergency",
+      "category": "burns",
+      "text": "Turn off power source first. Do not touch person if electricity is active. Call emergency services. Electrical burns require medical evaluation."
+    },
+    {
+      "title": "Sunburn - care",
+      "category": "burns",
+      "text": "Cool skin with water, hydrate, apply gentle moisturizer. Seek medical help if blistering large area, fever, or severe pain."
+    },
+    {
+      "title": "Burn blisters - what not to do",
+      "category": "burns",
+      "text": "Do not pop blisters. Keep area clean and covered. Seek care if signs of infection appear (pus, fever, spreading redness)."
+    },
+  
+    {
+      "title": "Fracture suspicion - first aid",
+      "category": "injury",
+      "text": "Immobilize the area, avoid moving the limb, apply cold pack, and seek urgent medical help. Do not attempt to straighten bones."
+    },
+    {
+      "title": "Sprain/strain - basic care",
+      "category": "injury",
+      "text": "Use RICE: Rest, Ice, Compression, Elevation. Seek care if severe swelling, deformity, or inability to bear weight."
+    },
+    {
+      "title": "Head injury - danger signs",
+      "category": "injury",
+      "text": "Seek urgent care if loss of consciousness, vomiting, confusion, severe headache, seizures, unequal pupils, or bleeding from ear/nose."
+    },
+    {
+      "title": "Back pain after fall",
+      "category": "injury",
+      "text": "Avoid movement if spine injury suspected. Keep person still and call emergency services if numbness, weakness, or severe pain."
+    },
+    {
+      "title": "Neck injury - first aid",
+      "category": "injury",
+      "text": "Do not move the neck. Stabilize head/neck and call emergency services. Movement can worsen spinal injury."
+    },
+  
+    {
+      "title": "Choking - adult first aid",
+      "category": "first_aid",
+      "text": "If person cannot speak or breathe, perform abdominal thrusts (Heimlich). Call emergency services. If unconscious, start CPR."
+    },
+    {
+      "title": "Choking - child precautions",
+      "category": "first_aid",
+      "text": "For children, use age-appropriate back blows and chest thrusts. Call emergency services if airway is blocked."
+    },
+    {
+      "title": "CPR - general guidance",
+      "category": "first_aid",
+      "text": "If unresponsive and not breathing normally, call emergency services and begin chest compressions at center of chest until help arrives."
+    },
+    {
+      "title": "Fainting - immediate steps",
+      "category": "first_aid",
+      "text": "Lay person down, raise legs slightly, loosen tight clothing, ensure airflow. Seek medical help if prolonged unconsciousness or repeated episodes."
+    },
+    {
+      "title": "Seizure - what to do",
+      "category": "first_aid",
+      "text": "Keep person safe, turn on side, do not restrain or put objects in mouth. Call emergency services if seizure lasts >5 minutes or repeats."
+    },
+  
+    {
+      "title": "Allergic reaction - mild",
+      "category": "allergy",
+      "text": "Mild allergy may cause itching or hives. Avoid trigger and monitor. Seek medical help if swelling spreads or breathing becomes difficult."
+    },
+    {
+      "title": "Anaphylaxis - emergency",
+      "category": "allergy",
+      "text": "If breathing difficulty, facial swelling, or collapse occurs, call emergency services immediately. Use prescribed epinephrine auto-injector if available."
+    },
+    {
+      "title": "Insect bite - care",
+      "category": "allergy",
+      "text": "Wash area, apply cold pack, avoid scratching. Seek care if severe swelling, fever, or breathing symptoms occur."
+    },
+    {
+      "title": "Bee sting - warning signs",
+      "category": "allergy",
+      "text": "Remove stinger gently, wash area, apply cold pack. Seek urgent care if hives, swelling of face, or breathlessness."
+    },
+    {
+      "title": "Skin rash - when to worry",
+      "category": "skin",
+      "text": "Seek medical attention for rash with fever, breathing difficulty, rapid spread, blistering, or swelling of face/eyes."
+    },
+  
+    {
+      "title": "Snake bite - first steps",
+      "category": "emergency",
+      "text": "Keep person calm, immobilize limb, remove tight items, avoid cutting/sucking. Get urgent medical help immediately."
+    },
+    {
+      "title": "Dog bite - wound care",
+      "category": "emergency",
+      "text": "Wash wound with soap and water for several minutes. Apply antiseptic. Seek medical help for rabies/tetanus advice."
+    },
+    {
+      "title": "Drowning near-miss - emergency",
+      "category": "emergency",
+      "text": "If coughing or breathing trouble after water incident, seek medical care. Call emergency services if unconscious or severe breathing difficulty."
+    },
+    {
+      "title": "Poisoning ingestion - emergency",
+      "category": "emergency",
+      "text": "Call poison control/emergency services. Do not induce vomiting unless instructed. Keep container label for doctors."
+    },
+    {
+      "title": "Electric shock - emergency response",
+      "category": "emergency",
+      "text": "Turn off power source, do not touch victim if still connected. Call emergency services. Monitor breathing and consciousness."
+    },
+  
+    {
+      "title": "Dengue prevention after rains",
+      "category": "infection_prevention",
+      "text": "Prevent mosquito breeding: remove stagnant water, use nets/repellent, wear long sleeves. Seek medical help for high fever, bleeding, severe weakness."
+    },
+    {
+      "title": "Malaria prevention tips",
+      "category": "infection_prevention",
+      "text": "Use mosquito nets, repellents, and avoid stagnant water. Seek care for fever with chills and body aches."
+    },
+    {
+      "title": "Wound infection signs",
+      "category": "infection_prevention",
+      "text": "Redness, warmth, swelling, pus, increasing pain, fever. Seek medical care early to prevent spreading infection."
+    },
+    {
+      "title": "Hand hygiene after disasters",
+      "category": "infection_prevention",
+      "text": "Wash hands with soap and safe water before eating and after toilet use. Use sanitizer if water is unavailable."
+    },
+    {
+      "title": "Prevent diarrhea after flood",
+      "category": "infection_prevention",
+      "text": "Drink boiled/treated water, eat fresh cooked food, avoid raw foods. Use ORS if diarrhea starts."
+    },
+  
+    {
+      "title": "Chest pain - emergency warning",
+      "category": "emergency",
+      "text": "Chest pain with sweating, breathlessness, nausea, or pain radiating to arm/jaw can be serious. Call emergency services immediately."
+    },
+    {
+      "title": "Stroke warning signs",
+      "category": "emergency",
+      "text": "Face droop, arm weakness, speech difficulty. Seek emergency care immediately. Early treatment can save life."
+    },
+    {
+      "title": "Severe abdominal pain",
+      "category": "emergency",
+      "text": "Seek urgent care if severe pain, vomiting blood, black stool, fainting, or high fever with pain."
+    },
+    {
+      "title": "Severe bleeding emergency",
+      "category": "emergency",
+      "text": "Apply pressure and call emergency services if bleeding is heavy or doesn’t stop quickly."
+    },
+    {
+      "title": "Unconscious person - immediate steps",
+      "category": "emergency",
+      "text": "Check breathing, call emergency services, place in recovery position if breathing. Start CPR if not breathing normally."
+    },
+  
+    {
+      "title": "Eye injury - basic care",
+      "category": "injury",
+      "text": "Do not rub eye. Rinse gently with clean water for minor irritants. Seek urgent care if chemical exposure, pain, or vision changes."
+    },
+    {
+      "title": "Foreign body in eye",
+      "category": "injury",
+      "text": "Blink and rinse with clean water. Do not poke. Seek medical help if object stuck or pain persists."
+    },
+    {
+      "title": "Ear pain - what to do",
+      "category": "general_health",
+      "text": "Avoid inserting objects. Seek care if severe pain, fever, discharge, or hearing loss."
+    },
+    {
+      "title": "Toothache - basic steps",
+      "category": "general_health",
+      "text": "Rinse mouth with warm salt water and keep area clean. Visit dentist if swelling, fever, or severe pain."
+    },
+    {
+      "title": "Minor allergy itching",
+      "category": "allergy",
+      "text": "Cool compress and avoid scratching. Seek care if rash spreads quickly or breathing symptoms occur."
+    },
+  
+    {
+      "title": "Low blood sugar symptoms",
+      "category": "diabetes",
+      "text": "If shaking, sweating, dizziness, give quick sugar (juice/glucose) if conscious. Seek urgent care if unconscious or symptoms persist."
+    },
+    {
+      "title": "High blood sugar warning signs",
+      "category": "diabetes",
+      "text": "Excess thirst, frequent urination, weakness. Seek medical care if confusion, vomiting, or deep breathing occurs."
+    },
+    {
+      "title": "Hypertension warning signs",
+      "category": "cardio",
+      "text": "Severe headache, chest pain, vision problems, weakness may require urgent evaluation. Do not ignore severe symptoms."
+    },
+    {
+      "title": "Palpitations - when to worry",
+      "category": "cardio",
+      "text": "Seek care if palpitations with dizziness, fainting, chest pain, or breathlessness."
+    },
+    {
+      "title": "Shortness of breath emergency",
+      "category": "cardio",
+      "text": "If sudden severe breathlessness occurs, call emergency services. Sit upright and keep calm."
+    },
+  
+    {
+      "title": "Pregnancy emergency signs",
+      "category": "women_health",
+      "text": "Seek urgent care if heavy bleeding, severe abdominal pain, fainting, severe headache, swelling, or reduced fetal movement."
+    },
+    {
+      "title": "Menstrual pain - basic tips",
+      "category": "women_health",
+      "text": "Warm compress, rest, hydration. Seek care if severe pain, fainting, heavy bleeding, or irregular symptoms."
+    },
+    {
+      "title": "UTI symptoms",
+      "category": "general_health",
+      "text": "Burning urination, frequent urge, lower abdominal discomfort. Drink fluids and seek medical care for fever, back pain, or worsening symptoms."
+    },
+    {
+      "title": "Back pain with fever",
+      "category": "general_health",
+      "text": "Back pain with fever can be serious. Seek medical evaluation especially with urinary symptoms."
+    },
+    {
+      "title": "Severe vomiting in pregnancy",
+      "category": "women_health",
+      "text": "Persistent vomiting causing dehydration needs medical care. Seek help if unable to keep fluids down."
+    },
+  
+    {
+      "title": "Mental stress during disasters",
+      "category": "mental_health",
+      "text": "Breathe slowly, stay with trusted people, limit exposure to disturbing news, and seek support. If panic attacks or self-harm thoughts occur, seek urgent help."
+    },
+    {
+      "title": "Panic attack calming steps",
+      "category": "mental_health",
+      "text": "Sit down, breathe in 4 seconds and out 6 seconds. Ground yourself by naming 5 things you see. Seek medical help if chest pain or severe distress occurs."
+    },
+    {
+      "title": "Sleep problems after trauma",
+      "category": "mental_health",
+      "text": "Try regular sleep routine, avoid screens late, talk to someone. Seek professional help if insomnia persists for weeks."
+    },
+    {
+      "title": "Anxiety symptoms",
+      "category": "mental_health",
+      "text": "Fast heartbeat, sweating, worry. Use breathing and grounding techniques. Seek help if it affects daily function."
+    },
+    {
+      "title": "Suicidal thoughts emergency",
+      "category": "mental_health",
+      "text": "If self-harm thoughts occur, seek immediate help from emergency services or trusted people. Do not stay alone."
+    },
+  
+    {
+      "title": "Waterborne infections after flood",
+      "category": "post_disaster_health",
+      "text": "Avoid flood water contact. Clean wounds, drink safe water, and watch for fever, diarrhea, skin infection. Seek medical help if symptoms appear."
+    },
+    {
+      "title": "Skin infection after water exposure",
+      "category": "post_disaster_health",
+      "text": "Wash affected skin with clean water, keep dry, avoid scratching. Seek care if redness spreads, pain increases, or fever occurs."
+    },
+    {
+      "title": "Tetanus risk after injuries",
+      "category": "post_disaster_health",
+      "text": "Deep/dirty wounds may need tetanus protection. Seek medical advice if not vaccinated or vaccination outdated."
+    },
+    {
+      "title": "Safe food after power outage",
+      "category": "post_disaster_health",
+      "text": "Avoid spoiled food. If fridge was off for many hours, discard perishable items. Eat freshly cooked food to prevent food poisoning."
+    },
+    {
+      "title": "Hygiene in shelters",
+      "category": "post_disaster_health",
+      "text": "Wash hands, keep wounds covered, wear mask if crowded, and drink safe water. Seek care for fever/cough outbreaks."
+    },
+  
+    {
+      "title": "Minor headache management",
+      "category": "general_health",
+      "text": "Rest, hydrate, reduce screen time. Seek urgent care if severe sudden headache, weakness, confusion, or neck stiffness."
+    },
+    {
+      "title": "Dizziness and weakness",
+      "category": "general_health",
+      "text": "Sit or lie down, drink water/ORS. Seek medical help if fainting, chest pain, or persistent dizziness."
+    },
+    {
+      "title": "Body pain and fatigue",
+      "category": "general_health",
+      "text": "Rest, hydrate, gentle stretching. Seek care if high fever, severe pain, or symptoms worsen."
+    },
+    {
+      "title": "Swelling in legs",
+      "category": "general_health",
+      "text": "Rest and elevate legs. Seek urgent care if one-sided swelling with pain, redness, chest pain, or breathlessness."
+    },
+    {
+      "title": "Persistent cough warning",
+      "category": "respiratory",
+      "text": "Seek medical evaluation if cough lasts >2 weeks, blood in sputum, weight loss, night sweats, or breathlessness."
+    }
+  ]
+  
