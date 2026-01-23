@@ -94,4 +94,7 @@ cd D:\Convolve
 D:\Convolve\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
 
 Frontend UI:
+cd D:\Convolve
+D:\Convolve\.venv\Scripts\python.exe -m streamlit run frontend_app.py
+
 http://localhost:8501
