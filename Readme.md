@@ -47,9 +47,6 @@ It uses **RAG (Retrieval Augmented Generation)**:
 - **Embeddings:** SentenceTransformers (`all-MiniLM-L6-v2`, 384 dim)
 - **LLM:** Groq
 - **PDF Extraction:** PyMuPDF (fitz)
-
----
-
 ## 📁 Project Structure
 
 Convolve/
