@@ -1,4 +1,4 @@
-# 🩺 Convolve — Disaster + Medical Safety Assistant
+# 🩺 Convolve — Disaster and Medical Safety Assistant
 
 Convolve is an AI-powered assistant that provides **instant safety guidance** during:
 - 🏥 Medical emergencies (burns, bleeding, chest pain, fever)
